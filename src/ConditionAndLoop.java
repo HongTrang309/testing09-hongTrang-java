@@ -1,7 +1,21 @@
 import java.util.Scanner;
 
 public class ConditionAndLoop {
+    /**
+     * VIẾT HÀM TÍNH TỔNG 2 SỐ NGUYÊN
+     */
+    public static int sum2number(int number1, int number2){
+        int sum = 0;
+        sum = number1 + number2;
+        return sum;
+    }
+
     public static void main(String[] args) {
+        int number1 = 10;
+        int number2 = 20;
+        int sum = sum2number(number1,number2);
+        System.out.println(sum);
+
 //        Scanner scanner = new Scanner(System.in);
 //        System.out.println("Nhập số nguyên: ");
 //        int number1 = scanner.nextInt();
@@ -99,17 +113,36 @@ public class ConditionAndLoop {
          *     OUTPUT: tổng các số 1--> n
          *     Process: for
          */
+//-------------
 //        Scanner sc = new Scanner(System.in);
 //        System.out.println("Nhập n ");
 //        int n = sc.nextInt();
+// --> move qua hàm nhập
+// ---------
 //        int sum = 0;
 //        for (int i = 1; i <= n ; i++){
 //            sum = sum + i;
 //        }
+//--> move qua hàm tính tổng
+/**
+ * Xác định tham số truyền vào cho hàm tính tổng
+ * Tham số: 2 số int
+ * Data type hàm: int
+ * process
+ */
+
+
+
+
+//-------------> move qua hàm xuất
 //        System.out.println("Tổng n là " + sum);
 
         /**
          * Tổng các số chẵn từ 1 --> 100
+         */
+
+        /**
+         *
          */
 //        int sum = 0;
 //        for (int i = 2; i <=100 ;i++){//i là viết tắt iterator
@@ -124,13 +157,13 @@ public class ConditionAndLoop {
  * Output: in ra bảng cửu chương thứ n
  * Process: for
  */
-        Scanner sc = new Scanner(System.in);
-        System.out.println(" Nhập bảng cửu chương muốn in ");
-        int n = sc.nextInt();
-        int result;
-        for (int i = 1; i <= 10; i++){
-            result = n * i;
-            System.out.println(n + " * " + i + " = " + result);
-        }
+//        Scanner sc = new Scanner(System.in);
+//        System.out.println(" Nhập bảng cửu chương muốn in ");
+//        int n = sc.nextInt();
+//        int result;
+//        for (int i = 1; i <= 10; i++){
+//            result = n * i;
+//            System.out.println(n + " * " + i + " = " + result);
+//        }
     }
 }
